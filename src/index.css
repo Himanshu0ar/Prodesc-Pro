@@ -1,0 +1,176 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Idea Factory Dark Theme - Deep Space Aesthetic */
+    --background: 225 25% 8%;           /* Deep charcoal */
+    --foreground: 210 40% 95%;
+
+    --card: 225 20% 12%;                /* Dark holographic cards */
+    --card-foreground: 210 40% 95%;
+
+    --popover: 225 20% 12%;
+    --popover-foreground: 210 40% 95%;
+
+    /* Electric Blue Primary */
+    --primary: 200 100% 50%;            /* Electric blue */
+    --primary-foreground: 225 25% 8%;
+    --primary-hover: 200 100% 45%;
+    --primary-light: 200 80% 75%;
+    --primary-glow: 200 100% 50%;
+
+    /* Magenta Secondary */
+    --secondary: 320 95% 65%;           /* Vibrant magenta */
+    --secondary-foreground: 225 25% 8%;
+    --secondary-hover: 320 95% 60%;
+    --secondary-light: 320 70% 85%;
+
+    /* Neon Green Accent */
+    --accent: 150 80% 55%;              /* Neon green */
+    --accent-foreground: 225 25% 8%;
+    --accent-hover: 150 80% 50%;
+    --accent-light: 150 60% 80%;
+
+    /* Success & Warning */
+    --success: 142 76% 50%;
+    --success-foreground: 225 25% 8%;
+    --warning: 45 100% 55%;
+    --warning-foreground: 225 25% 8%;
+
+    --muted: 225 15% 20%;
+    --muted-foreground: 210 20% 70%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 225 15% 25%;              /* Subtle borders */
+    --input: 225 15% 18%;               /* Dark inputs */
+    --ring: 200 100% 50%;
+
+    /* 3D Holographic Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(200 100% 50%), hsl(200 100% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(320 95% 65%), hsl(320 95% 75%));
+    --gradient-accent: linear-gradient(135deg, hsl(150 80% 55%), hsl(150 80% 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(225 25% 8%), hsl(225 20% 12%), hsl(200 100% 50% / 0.1));
+    --gradient-subtle: linear-gradient(135deg, hsl(225 25% 8%), hsl(225 20% 10%));
+    --gradient-card: linear-gradient(145deg, hsl(225 20% 12% / 0.8), hsl(225 15% 15% / 0.9));
+    --gradient-glass: linear-gradient(145deg, hsl(210 40% 95% / 0.1), hsl(210 40% 95% / 0.05));
+    
+    /* Holographic & Glow Effects */
+    --shadow-soft: 0 4px 20px -4px hsl(225 25% 8% / 0.3);
+    --shadow-medium: 0 10px 30px -5px hsl(225 25% 8% / 0.4);
+    --shadow-large: 0 25px 50px -12px hsl(225 25% 8% / 0.5);
+    --shadow-glow: 0 0 40px hsl(200 100% 50% / 0.4), 0 0 80px hsl(200 100% 50% / 0.2);
+    --shadow-glow-accent: 0 0 30px hsl(150 80% 55% / 0.4), 0 0 60px hsl(150 80% 55% / 0.2);
+    --shadow-glow-secondary: 0 0 30px hsl(320 95% 65% / 0.4), 0 0 60px hsl(320 95% 65% / 0.2);
+    --shadow-holographic: 0 8px 32px hsl(200 100% 50% / 0.15), inset 0 1px 0 hsl(210 40% 95% / 0.1);
+    --shadow-glass: 0 8px 32px hsl(225 25% 8% / 0.3), inset 0 1px 0 hsl(210 40% 95% / 0.1);
+    
+    /* 3D & Holographic Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-glow: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --transition-3d: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+                     box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Holographic Glass Effects */
+    --glass-border: 1px solid hsl(210 40% 95% / 0.2);
+    --glass-bg: hsl(225 20% 12% / 0.8);
+    --glass-backdrop: blur(12px) saturate(180%);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Additional 3D Animations */
+@keyframes shine {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes float-particles {
+  0%, 100% { 
+    transform: translateY(0px) rotate(0deg); 
+    opacity: 0.4;
+  }
+  50% { 
+    transform: translateY(-20px) rotate(180deg); 
+    opacity: 1;
+  }
+}
